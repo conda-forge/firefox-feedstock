@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "162.0"
+  version: "162.0.2"
 
 package:
   name: firefox
@@ -12,17 +12,17 @@ source:
   - if: linux and x86_64
     then:
       url: https://ftp.mozilla.org/pub/firefox/releases/${{ version }}/linux-x86_64/en-US/firefox-${{ version }}.tar.xz
-      sha256: 3cd015b2a42a2ae679680bfc711c3fcc1e18efc76c0c1a91e3a020b5a1747c03
+      sha256: 3d49013a713e8b3d17782bfc691fc1990f8a29b95c6548b6916b9c7a15106a31
       target_directory: firefox
   - if: osx
     then:
       url: https://ftp.mozilla.org/pub/firefox/releases/${{ version }}/mac/en-US/Firefox%20${{ version }}.pkg
-      sha256: 2027b2a7c8045bac605d787a09176d0d777458cc7a7018d702442b4f1cc42adc
+      sha256: 0e0e5d6dc9cc73dabf3756f1655c6539ad18e7ae037ff6f78c47fd9b57745954
       file_name: firefox.pkg
   - if: win
     then:
       url: https://ftp.mozilla.org/pub/firefox/releases/${{ version }}/win64/en-US/Firefox%20Setup%20${{ version }}.msi
-      sha256: 33c00ea437bf102883e9d0eb199e203cbe44641fc2624da92353e8dca60a2f68
+      sha256: 0f25fa442dfa9a254377391caee30987296dd4c7d5cbd1c84b6df8f5b63b2489
       file_name: firefox.msi
 
 build:
